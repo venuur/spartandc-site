@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Spartan Data Centers — Modular AI Data Center Systems</title>
+<meta name="description" content="Spartan Data Centers delivers modular AI data center systems, capital formation, and tenant coordination — from factory to site in months, not years." />
+<meta name="theme-color" content="#0E0E10" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Spartan Data Centers" />
+<meta property="og:description" content="Modular AI data center systems. Capital. Capacity. Delivered." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.spartandc.com/" />
+<meta property="og:image" content="https://www.spartandc.com/assets/prefab-multistory.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230E0E10'/%3E%3Ctext x='50' y='70' font-family='Georgia' font-size='68' font-weight='700' fill='%23A6192E' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+<style>
+  :root {
+    --ink: #0E0E10;           /* near-black */
+    --ink-2: #17171A;         /* card surface */
+    --ink-3: #22222A;         /* hairlines */
+    --paper: #F4F1EA;         /* warm off-white */
+    --paper-2: #E8E3D8;       /* slightly deeper */
+    --crimson: #A6192E;       /* deep crimson */
+    --crimson-deep: #7E0F20;
+    --gold: #C5A572;          /* antique gold */
+    --gold-soft: #D9BE8A;
+    --text-muted: #8A8A92;
+    --text-muted-light: #5C5C65;
+    --max-w: 1240px;
+    --gutter: clamp(1.25rem, 4vw, 3rem);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  /* ——— Shared structure ——— */
+  .wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--gutter); }
+
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--crimson);
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--crimson);
+  }
+
+  h1, h2, h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  /* ——— Nav ——— */
+  .nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 50;
+    padding: 1.1rem 0;
+    background: rgba(14, 14, 16, 0);
+    transition: background 0.3s ease, backdrop-filter 0.3s ease, padding 0.3s ease;
+  }
+  .nav.scrolled {
+    background: rgba(14, 14, 16, 0.98);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 0.8rem 0;
+    border-bottom: 1px solid rgba(197, 165, 114, 0.2);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+  }
+  .logo {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--paper);
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .logo-mark {
+    width: 32px; height: 32px;
+    border: 1.5px solid var(--gold);
+    background: #fff;
+    display: grid; place-items: center;
+    padding: 3px;
+    box-sizing: border-box;
+  }
+  .logo-mark img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--paper-2);
+  }
+  .nav-links a { position: relative; padding: 0.3rem 0; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--gold); }
+  @media (max-width: 700px) { .nav-links { display: none; } }
+
+  /* ——— Hero ——— */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: flex-end;
+    background: var(--ink);
+    color: var(--paper);
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(14,14,16,0.45) 0%, rgba(14,14,16,0.75) 60%, rgba(14,14,16,0.95) 100%),
+      url('assets/hero.jpg') center/cover no-repeat;
+    z-index: 0;
+  }
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(197,165,114,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(197,165,114,0.05) 1px, transparent 1px);
+    background-size: 80px 80px;
+    z-index: 1;
+    mix-blend-mode: overlay;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 10rem 0 6rem;
+    width: 100%;
+  }
+  .hero-content .wrap { display: grid; gap: 2rem; }
+  .hero .eyebrow { color: var(--gold); }
+  .hero .eyebrow::before { background: var(--gold); }
+  .hero h1 {
+    font-size: clamp(2.75rem, 8vw, 6.5rem);
+    font-weight: 600;
+    color: var(--paper);
+    max-width: 14ch;
+  }
+  .hero h1 .accent { color: var(--gold); font-style: italic; font-weight: 500; }
+  .hero-sub {
+    font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+    color: var(--paper-2);
+    max-width: 52ch;
+    line-height: 1.55;
+    font-weight: 300;
+  }
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem 3rem;
+    padding-top: 2rem;
+    margin-top: 1rem;
+    border-top: 1px solid rgba(197,165,114,0.25);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .hero-meta strong {
+    display: block;
+    color: var(--gold);
+    font-weight: 500;
+    font-size: 13px;
+    margin-bottom: 0.2rem;
+  }
+  .hero-scroll {
+    position: absolute;
+    bottom: 2rem; left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex; flex-direction: column; align-items: center; gap: 0.6rem;
+    opacity: 0.8;
+  }
+  .hero-scroll::after {
+    content: "";
+    width: 1px; height: 40px;
+    background: linear-gradient(180deg, var(--gold), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; transform: scaleY(0.6); }
+    50% { opacity: 1; transform: scaleY(1); }
+  }
+
+  /* ——— Section base ——— */
+  section { padding: clamp(4.5rem, 9vw, 8rem) 0; position: relative; }
+  .section-dark { background: var(--ink); color: var(--paper); }
+  .section-dark .eyebrow { color: var(--gold); }
+  .section-dark .eyebrow::before { background: var(--gold); }
+  .section-dark h2 { color: var(--paper); }
+
+  .section-head {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-bottom: 3.5rem;
+    max-width: 62rem;
+  }
+  .section-head h2 {
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+  }
+  .section-head p {
+    color: var(--text-muted-light);
+    font-size: 1.1rem;
+    max-width: 56ch;
+    line-height: 1.55;
+  }
+  .section-dark .section-head p { color: var(--text-muted); }
+
+  .section-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--crimson);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+  }
+  .section-dark .section-num { color: var(--gold); }
+
+  /* ——— Deliver (3-pillar) ——— */
+  .deliver-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--ink-3);
+    border-bottom: 1px solid var(--ink-3);
+  }
+  @media (max-width: 860px) {
+    .deliver-grid { grid-template-columns: 1fr; }
+  }
+  .deliver-card {
+    padding: 3rem 2rem;
+    border-right: 1px solid var(--ink-3);
+    position: relative;
+    background: var(--ink);
+    transition: background 0.3s;
+  }
+  .deliver-card:last-child { border-right: none; }
+  @media (max-width: 860px) {
+    .deliver-card { border-right: none; border-bottom: 1px solid var(--ink-3); }
+    .deliver-card:last-child { border-bottom: none; }
+  }
+  .deliver-card:hover { background: #1a1a1f; }
+  .deliver-card .num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    margin-bottom: 2rem;
+  }
+  .deliver-card h3 {
+    font-size: 1.6rem;
+    color: var(--paper);
+    margin-bottom: 1rem;
+    line-height: 1.15;
+  }
+  .deliver-card h3 em { color: var(--crimson); font-style: normal; }
+  .deliver-card p {
+    color: var(--text-muted);
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+
+  /* ——— Product feature (alternating image+text) ——— */
+  .feature {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+  }
+  .feature.reverse { grid-template-columns: 1fr 1.15fr; }
+  .feature.reverse .feature-img { order: 2; }
+  .feature.reverse .feature-text { order: 1; }
+  @media (max-width: 860px) {
+    .feature, .feature.reverse { grid-template-columns: 1fr; }
+    .feature.reverse .feature-img { order: 1; }
+    .feature.reverse .feature-text { order: 2; }
+  }
+
+  .feature-img {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--ink-2);
+  }
+  .feature-img img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+  }
+  .feature-img::before {
+    content: "";
+    position: absolute;
+    top: -10px; left: -10px;
+    width: 60px; height: 60px;
+    border-top: 2px solid var(--gold);
+    border-left: 2px solid var(--gold);
+    z-index: 2;
+  }
+  .feature-img::after {
+    content: "";
+    position: absolute;
+    bottom: -10px; right: -10px;
+    width: 60px; height: 60px;
+    border-bottom: 2px solid var(--crimson);
+    border-right: 2px solid var(--crimson);
+    z-index: 2;
+  }
+
+  .feature-text h3 {
+    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+    margin-bottom: 1.25rem;
+    line-height: 1.1;
+  }
+  .feature-text .lead {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--text-muted-light);
+    margin-bottom: 1.75rem;
+  }
+  .feature-text ul {
+    list-style: none;
+    border-top: 1px solid rgba(14,14,16,0.12);
+  }
+  .feature-text li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(14,14,16,0.12);
+    font-size: 0.98rem;
+    color: var(--ink);
+  }
+  .feature-text li::before {
+    content: attr(data-label);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--crimson);
+    text-transform: uppercase;
+    align-self: center;
+    min-width: 4ch;
+    font-weight: 500;
+  }
+
+  /* ——— Factory gallery ——— */
+  .factory {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .factory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+    margin-top: 3rem;
+  }
+  @media (max-width: 860px) { .factory-grid { grid-template-columns: repeat(2, 1fr); } }
+  .factory-grid img {
+    width: 100%; aspect-ratio: 4/5; object-fit: cover;
+    object-position: center;
+    filter: grayscale(0.15) contrast(1.05);
+    transition: filter 0.4s;
+  }
+  .factory-grid img:hover { filter: grayscale(0) contrast(1.05); }
+
+  /* ——— Timeline ——— */
+  .timeline {
+    background: var(--paper-2);
+  }
+  .timeline-track {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    position: relative;
+    margin-top: 2rem;
+  }
+  .timeline-track::before {
+    content: "";
+    position: absolute;
+    top: 42px;
+    left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--crimson), var(--gold));
+    z-index: 0;
+  }
+  @media (max-width: 860px) {
+    .timeline-track { grid-template-columns: 1fr; gap: 1.5rem; }
+    .timeline-track::before { display: none; }
+  }
+  .timeline-step {
+    position: relative;
+    z-index: 1;
+    padding: 0 1rem;
+    text-align: left;
+  }
+  .timeline-node {
+    width: 28px; height: 28px;
+    background: var(--paper);
+    border: 2px solid var(--crimson);
+    display: grid; place-items: center;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--crimson);
+    position: relative;
+    margin: 28px 0 1.5rem;
+  }
+  .timeline-step h4 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    letter-spacing: -0.01em;
+  }
+  .timeline-step .dur {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: var(--crimson-deep);
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .timeline-summary {
+    margin-top: 3rem;
+    padding: 1.5rem 2rem;
+    border-left: 3px solid var(--gold);
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  .timeline-summary strong { color: var(--crimson); font-style: normal; font-weight: 700; }
+
+  /* ——— Floorplan ——— */
+  .floorplan {
+    background: var(--paper);
+  }
+  .floorplan-holder {
+    position: relative;
+    background: #fff;
+    padding: clamp(1rem, 3vw, 3rem);
+    border: 1px solid var(--ink-3);
+    overflow: hidden;
+  }
+  .floorplan-holder::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: var(--crimson);
+  }
+  .floorplan-holder img {
+    width: 100%;
+    height: auto;
+  }
+  .floorplan-caption {
+    display: flex; flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--ink-3);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted-light);
+  }
+  .floorplan-caption strong { color: var(--crimson); font-weight: 500; }
+
+  /* ——— Contact ——— */
+  .contact {
+    background: var(--ink);
+    color: var(--paper);
+    position: relative;
+    overflow: hidden;
+  }
+  .contact::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .contact-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .contact-inner { grid-template-columns: 1fr; }
+  }
+  .contact h2 {
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    color: var(--paper);
+    margin-bottom: 1.5rem;
+    line-height: 1.05;
+  }
+  .contact h2 em { color: var(--gold); font-style: italic; font-weight: 500; }
+  .contact-lead {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 42ch;
+  }
+  .contact-card {
+    background: var(--ink-2);
+    padding: 2.5rem;
+    border: 1px solid var(--ink-3);
+    position: relative;
+  }
+  .contact-card::before {
+    content: "";
+    position: absolute;
+    top: -1px; left: -1px;
+    width: 40px; height: 40px;
+    border-top: 2px solid var(--crimson);
+    border-left: 2px solid var(--crimson);
+  }
+  .contact-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+    font-weight: 500;
+  }
+  .contact-link {
+    font-family: 'Fraunces', serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--paper);
+    display: inline-block;
+    padding-bottom: 0.2rem;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.25s, color 0.25s;
+    word-break: break-all;
+  }
+  .contact-link:hover { border-color: var(--gold); color: var(--gold); }
+  .contact-row { margin-bottom: 2rem; }
+  .contact-row:last-child { margin-bottom: 0; }
+
+  /* ——— Footer ——— */
+  footer {
+    background: var(--ink);
+    color: var(--text-muted);
+    padding: 2.5rem 0;
+    border-top: 1px solid var(--ink-3);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .footer-inner {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  footer .gold { color: var(--gold); }
+
+  /* ——— Reveal animation ——— */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .hero-scroll::after { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark"><img src="assets/spartan_helmet.png" alt="Spartan helmet"></span>
+      Spartan Data Centers
+    </a>
+    <div class="nav-links">
+      <a href="#deliver">Deliver</a>
+      <a href="#modular">Systems</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="wrap">
+      <span class="eyebrow">Modular AI Data Center Systems</span>
+      <h1>Capital. Capacity.<br /><span class="accent">Delivered.</span></h1>
+      <p class="hero-sub">
+        Spartan Data Centers designs, finances, and integrates modular AI data center
+        systems &mdash; bringing factory-built infrastructure to the sites where power
+        and demand meet.
+      </p>
+      <div class="hero-meta">
+        <div><strong>Capacity</strong>2.5 MW superpod &middot; 10 MW reference</div>
+        <div><strong>Delivery</strong>4.5 &ndash; 7 months, site to commissioning</div>
+        <div><strong>Form</strong>Prefabricated modular &amp; multi-story steel</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</header>
+
+<!-- DELIVER -->
+<section id="deliver" class="section-dark">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-num">01 &mdash; What We Deliver</div>
+      <h2>Three capabilities, one integrated platform.</h2>
+      <p>
+        The AI build-out needs more than hardware. It needs capital, speed, and
+        tenants ready to fill capacity the moment it energizes. Spartan brings
+        all three under one contract.
+      </p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="deliver-grid reveal">
+      <div class="deliver-card">
+        <div class="num">01</div>
+        <h3>Capital &amp; <em>Financing</em></h3>
+        <p>Sponsor equity, project finance, and development capital structured
+          for modular AI data center builds &mdash; from site control through
+          commissioning.</p>
+      </div>
+      <div class="deliver-card">
+        <div class="num">02</div>
+        <h3>Modular Build <em>System</em></h3>
+        <p>Factory-integrated mechanical, electrical, and IT architecture
+          that compresses construction timelines and removes field-build risk.</p>
+      </div>
+      <div class="deliver-card">
+        <div class="num">03</div>
+        <h3>GPU Tenant <em>Coordination</em></h3>
+        <p>Neocloud and enterprise tenant sourcing, lease structuring, and
+          capacity reservation &mdash; so built megawatts convert to revenue on day one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODULAR 2-STORY -->
+<section id="modular">
+  <div class="wrap">
+    <div class="feature reveal">
+      <div class="feature-img">
+        <img src="assets/modular-2story.jpg" alt="Two-story modular data center building with mechanical infrastructure" loading="lazy" />
+      </div>
+      <div class="feature-text">
+        <div class="section-num">02 &mdash; System</div>
+        <h3>Two-Story Modular Design</h3>
+        <p class="lead">
+          Factory-built modular blocks stack into a rapidly deployable
+          two-story footprint &mdash; the shortest path from power to production
+          for sites that need capacity now.
+        </p>
+        <ul>
+          <li data-label="Form">Prefabricated steel modules with integrated MEP</li>
+          <li data-label="Power">Scalable from 2.5 MW superpods to 40+ MW deployments</li>
+          <li data-label="Site">Greenfield, brownfield, and repowered industrial parcels</li>
+          <li data-label="Cooling">Liquid-capable for next-generation GPU density</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MULTI-STORY -->
+<section style="background: var(--paper-2);">
+  <div class="wrap">
+    <div class="feature reverse reveal">
+      <div class="feature-img">
+        <img src="assets/prefab-multistory.jpg" alt="Multi-story prefabricated steel data center campus with rooftop cooling plant" loading="lazy" />
+      </div>
+      <div class="feature-text">
+        <div class="section-num">03 &mdash; Scale</div>
+        <h3>Multi-Story Prefab Steel DC</h3>
+        <p class="lead">
+          For campus-scale deployments, the same modular method extends
+          vertically &mdash; stacking data hall, cooling, and support floors
+          into a dense, land-efficient footprint.
+        </p>
+        <ul>
+          <li data-label="Scale">Multi-MW halls engineered for AI workloads</li>
+          <li data-label="Method">Steel-frame prefab with site-integrated chiller plant</li>
+          <li data-label="Speed">Parallel factory + site work compresses critical path</li>
+          <li data-label="Density">Optimized power-per-acre for constrained sites</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACTORY -->
+<section class="factory">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-num" style="color: var(--gold);">04 &mdash; Supply Chain</div>
+      <h2 style="color: var(--paper);">From the factory to your site.</h2>
+      <p style="color: var(--text-muted);">
+        Our manufacturing partnerships mean components arrive pre-assembled and
+        pre-tested. Field crews install &mdash; they don&rsquo;t fabricate.
+        That is how timelines collapse.
+      </p>
+    </div>
+    <div class="factory-grid reveal">
+      <img src="assets/factory-1.jpg" alt="Integrated piping and mechanical systems inside modular unit" loading="lazy" />
+      <img src="assets/factory-2.jpg" alt="Factory floor cooling coil assembly" loading="lazy" />
+      <img src="assets/factory-3.jpg" alt="IT rack integration and cable management at factory" loading="lazy" />
+      <img src="assets/factory-4.jpg" alt="Finished modular interior corridor ready for shipment" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline" id="timeline">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-num">05 &mdash; Development Timeline</div>
+      <h2>Site control to commissioning in under seven months.</h2>
+      <p>
+        Parallelized design, permitting, and factory fabrication mean the
+        critical path is shorter than traditional stick-build by a factor of two.
+      </p>
+    </div>
+
+    <div class="timeline-track reveal">
+      <div class="timeline-step">
+        <div class="timeline-node">01</div>
+        <h4>Design</h4>
+        <div class="dur">1 Month</div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-node">02</div>
+        <h4>Permitting</h4>
+        <div class="dur">1 Month</div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-node">03</div>
+        <h4>Manufacturing</h4>
+        <div class="dur">1&ndash;3 Months</div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-node">04</div>
+        <h4>Shipping &amp; Delivery</h4>
+        <div class="dur">1.5 Months</div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-node">05</div>
+        <h4>Commissioning</h4>
+        <div class="dur">1 Month</div>
+      </div>
+    </div>
+
+    <div class="timeline-summary reveal">
+      Total site-to-production: <strong>4.5 to 7 months.</strong>
+      Parallelized with power interconnection and tenant fit-out.
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-inner">
+      <div class="reveal">
+        <div class="section-num" style="color: var(--gold);">07 &mdash; Contact</div>
+        <h2>Let&rsquo;s build <em>capacity</em> together.</h2>
+        <p class="contact-lead">
+          For tenant inquiries, site opportunities, capital partnership,
+          or general questions &mdash; reach out directly.
+        </p>
+      </div>
+
+      <div class="contact-card reveal">
+        <div class="contact-row">
+          <div class="contact-label">Email</div>
+          <a href="mailto:carl@spartandc.com" class="contact-link">carl@spartandc.com</a>
+        </div>
+        <div class="contact-row">
+          <div class="contact-label">LinkedIn</div>
+          <a href="https://www.linkedin.com/in/carlmorrisphd/" target="_blank" rel="noopener" class="contact-link">Carl Morris, Ph.D.</a>
+        </div>
+        <div class="contact-row">
+          <div class="contact-label">Company</div>
+          <a href="https://www.linkedin.com/company/spartan-data-centers/" target="_blank" rel="noopener" class="contact-link">Spartan Data Centers on LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>&copy; <span id="year">2026</span> <span class="gold">Spartan Data Centers Corp.</span></div>
+    <div>Modular AI Data Center Systems</div>
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Nav scroll state
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Intersection-based reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+
+</body>
+</html>
