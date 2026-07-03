@@ -127,6 +127,32 @@
     width: 31px; height: 31px;
     object-fit: contain;
   }
+  .nav-brand {
+    display: flex;
+    align-items: center;
+  }
+  .nav-partner {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-left: 1.5rem;
+    padding-left: 1.5rem;
+    border-left: 1px solid rgba(197, 165, 114, 0.25);
+  }
+  .nav-partner-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .nav-partner-badge {
+    height: 34px;
+    width: auto;
+    display: block;
+  }
+  @media (max-width: 900px) { .nav-partner { display: none; } }
   .nav-links {
     display: flex;
     gap: 2rem;
@@ -616,6 +642,17 @@
     gap: 1rem;
   }
   footer .gold { color: var(--gold); }
+  .footer-legal {
+    max-width: var(--max-w);
+    margin: 1.5rem auto 0;
+    padding: 1.25rem var(--gutter) 0;
+    border-top: 1px solid var(--ink-3);
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    text-transform: none;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
 
   /* ——— Reveal animation ——— */
   .reveal {
@@ -639,10 +676,16 @@
 <!-- NAV -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <a href="#top" class="logo">
-      <span class="logo-mark"><img src="assets/spartan_helmet.png" alt="Spartan helmet"></span>
-      Spartan Data Centers
-    </a>
+    <div class="nav-brand">
+      <a href="#top" class="logo">
+        <span class="logo-mark"><img src="assets/spartan_helmet.png" alt="Spartan helmet"></span>
+        Spartan Data Centers
+      </a>
+      <div class="nav-partner">
+        <span class="nav-partner-label">Powered by the</span>
+        <img src="assets/nvidia-inception-badge.svg" alt="NVIDIA Inception Program member badge" class="nav-partner-badge" />
+      </div>
+    </div>
     <div class="nav-links">
       <a href="#deliver">Deliver</a>
       <a href="#modular">Systems</a>
@@ -724,15 +767,15 @@
       </div>
       <div class="feature-text">
         <div class="section-num">02 &mdash; System</div>
-        <h3>NVIDIA-Validated Modular Build System</h3>
+        <h3>NVIDIA-Ready Modular Build System</h3>
         <p class="lead">
           We provide a reliable modular build system that supports a wide range of
-          hardware &mdash; from H100s to B300 and Rubin. Every design is developed
-          in close collaboration with NVIDIA to ensure customer success.
+          hardware &mdash; from H100s to B300 and Rubin. Every design aligns with
+          NVIDIA reference architectures and design requirements.
         </p>
         <ul>
           <li data-label="Hardware">H100, B200, B300, and Rubin GPU configurations</li>
-          <li data-label="Validation">NVIDIA-validated designs for every deployment</li>
+          <li data-label="Validation">NVIDIA-ready designs for every deployment</li>
           <li data-label="Form">Prefabricated steel modules with integrated MEP</li>
           <li data-label="Cooling">Liquid-capable for next-generation GPU density</li>
         </ul>
@@ -868,8 +911,12 @@
 
 <footer>
   <div class="footer-inner">
-    <div>&copy; <span id="year">2026</span> <span class="gold">Spartan Data Centers Corp.</span></div>
+    <div>&copy; <span id="year">2026</span> <span class="gold">Spartan Data Centers Inc.</span></div>
     <div>Modular AI Data Center Systems</div>
+  </div>
+  <div class="footer-legal">
+    &copy; 2025 NVIDIA, the NVIDIA logo, and B200, B300, H100, and Rubin are trademarks and/or
+    registered trademarks of NVIDIA Corporation in the U.S. and other countries.
   </div>
 </footer>
 
